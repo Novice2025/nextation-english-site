@@ -1,0 +1,28 @@
+    /* src/main.css */
+
+    /* Tailwind CSS v4 directives */
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    /* Custom configuration for Tailwind CSS v4 */
+    @config {
+      theme: {
+        extend: {
+          // Add your custom colors, fonts, etc., here
+          // For example:
+          // colors: {
+          //   'primary': '#ff0000',
+          // },
+        }
+      }
+      // Add any Tailwind plugins here
+      // plugins: [
+      //   require('@tailwindcss/forms'),
+      // ],
+    }
+
+    /* Your other custom global CSS should go below this */
+    body {
+      font-family: sans-serif; /* Example custom style */
+    }
